@@ -1,5 +1,7 @@
 # Light Cloud MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-light-cloud-com-mcp-server-1386a93f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-light-cloud-com-mcp-server-1386a93f)
+
 An [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) server that enables Claude to deploy and manage applications on Light Cloud Platform.
 
 ## No account yet? Start here
